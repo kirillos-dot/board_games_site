@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "title": "Каркассон",
+    "vendor_code": "HK-001",
+    "description": "Строим средневековую карту из квадратных плиток. 2–5 игроков.",
+    "price": 2490,
+    "img": "./images/game_01.svg"
+  },
+  {
+    "id": "2",
+    "title": "Колонизаторы",
+    "vendor_code": "HK-002",
+    "description": "Добываем ресурсы и строим поселения на острове. 3–4 игрока.",
+    "price": 3990,
+    "img": "./images/game_02.svg"
+  },
+  {
+    "id": "3",
+    "title": "Билет на поезд: Европа",
+    "vendor_code": "HK-003",
+    "description": "Строим железные дороги между городами Европы. 2–5 игроков.",
+    "price": 4490,
+    "img": "./images/game_03.svg"
+  },
+  {
+    "id": "4",
+    "title": "Кодовые имена",
+    "vendor_code": "HK-004",
+    "description": "Командная игра на слова и ассоциации. 4–8 игроков.",
+    "price": 1690,
+    "img": "./images/game_04.svg"
+  },
+  {
+    "id": "5",
+    "title": "Диксит",
+    "vendor_code": "HK-005",
+    "description": "Угадываем загаданную картинку по подсказке. 3–6 игроков.",
+    "price": 2990,
+    "img": "./images/game_05.svg"
+  },
+  {
+    "id": "6",
+    "title": "Азул",
+    "vendor_code": "HK-006",
+    "description": "Собираем мозаику из цветных плиток. 2–4 игрока.",
+    "price": 3290,
+    "img": "./images/game_06.svg"
+  },
+  {
+    "id": "7",
+    "title": "Покорители кубиков",
+    "vendor_code": "HK-007",
+    "description": "Быстрая игра с бросками кубиков. 2–6 игроков.",
+    "price": 990,
+    "img": "./images/game_07.svg"
+  },
+  {
+    "id": "8",
+    "title": "Пандемия",
+    "vendor_code": "HK-008",
+    "description": "Все вместе спасаем мир от болезней. 2–4 игрока.",
+    "price": 3490,
+    "img": "./images/game_08.svg"
+  },
+  {
+    "id": "9",
+    "title": "Бэнг!",
+    "vendor_code": "HK-009",
+    "description": "Дикий Запад: шериф против бандитов. 4–7 игроков.",
+    "price": 1490,
+    "img": "./images/game_09.svg"
+  },
+  {
+    "id": "10",
+    "title": "Манчкин",
+    "vendor_code": "HK-010",
+    "description": "Карточная игра про монстров и сокровища. 3–6 игроков.",
+    "price": 1590,
+    "img": "./images/game_10.svg"
+  },
+  {
+    "id": "11",
+    "title": "Сплендор",
+    "vendor_code": "HK-011",
+    "description": "Собираем драгоценные камни и покупаем карты. 2–4 игрока.",
+    "price": 2690,
+    "img": "./images/game_11.svg"
+  },
+  {
+    "id": "12",
+    "title": "Подарочный сертификат",
+    "vendor_code": "HK-012",
+    "description": "Вечер в нашем клубе для одного человека.",
+    "price": 900,
+    "img": "./images/game_12.svg"
+  }
+]

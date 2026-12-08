@@ -1,0 +1,33 @@
+/* мои стили, подключаются после bootstrap */
+
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+/* карточка игры в магазине */
+.product {
+  width: 220px;
+}
+
+.product img {
+  width: 100%;
+}
+
+/* карточка человека на странице программы */
+.person {
+  width: 260px;
+}
+
+.person img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* на телефоне карточки во всю ширину */
+@media (max-width: 576px) {
+  .product,
+  .person {
+    width: 100%;
+  }
+}
